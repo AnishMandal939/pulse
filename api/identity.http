@@ -1,0 +1,9 @@
+@identity = http://localhost:8082
+
+### Liveness
+# @name healthz
+GET {{identity}}/healthz
+
+### Readiness
+# @name readyz
+GET {{identity}}/readyz
